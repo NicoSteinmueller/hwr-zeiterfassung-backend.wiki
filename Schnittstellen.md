@@ -1,5 +1,6 @@
 # Login
 ## Basic Login
+Method: Post
 URL: /login/basicLogin
 
 Attributes:
@@ -12,6 +13,7 @@ Response:
 
 # Role
 ## all Roles
+Methode: Get
 URL: /role/getAllRoles
 
 Attributes: none
