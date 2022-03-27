@@ -22,3 +22,16 @@ Attributes: none
 
 Response:
 - Iterable<Role>
+
+# Human
+## Projects
+Methode: Get
+
+URL: /human/getAllProjects
+
+Attributes:
+- String email
+- String password
+
+Response:
+- Iterable<Project>
