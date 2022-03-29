@@ -36,6 +36,17 @@ Attributes:
 Response:
 - Iterable<Project>
 
+## Name
+Methode: Get
+
+URL: /human/name
+
+Attributes:
+- String email
+- String password
+
+Response:
+- Map<String, String>
 
 # Book
 ## book Time
