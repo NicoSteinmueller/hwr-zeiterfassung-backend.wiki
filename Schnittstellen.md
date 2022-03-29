@@ -35,3 +35,21 @@ Attributes:
 
 Response:
 - Iterable<Project>
+
+
+# Book
+## book Time
+Methode: Get
+
+URL: /book/time
+
+Attributes:
+- String email
+- String password
+- boolean isStart
+- boolean pause
+- String note
+- int projectId
+
+Response:
+- Http Status
