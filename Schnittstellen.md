@@ -64,3 +64,18 @@ Attributes:
 
 Response:
 - Http Status
+
+
+## get if Time Status to book is Start
+Methode: Get
+
+URL: /book/isTimeStatusToBookStart
+
+Attributes:
+- String email
+- String password
+- boolean pause
+
+Response:
+- true = Start ist zu buchen
+- false = Ende ist zu buchen
